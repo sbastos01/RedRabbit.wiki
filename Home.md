@@ -1,4 +1,4 @@
-Short description!
+Proposed Short presentation!
 
 To explore RedRabbit POC at a Fortune 500 cia. The design is user centric "ME". The ML and AI tools are augmented tools for crawl, collect, enhance and mine the business data as a PDS.
 
