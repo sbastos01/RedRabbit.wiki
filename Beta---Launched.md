@@ -43,16 +43,7 @@ By implementing the data lake integration endpoint the RedRabbit platform will a
 Data lake:  just above 4,000 records // Cisco-GPU >> Project Report Link
 Crawler: Cisco,  "Machine Learning", "deep learning", gpu, nvidia
 
-Main index SME Histogram
-SME	count	Percentage
-1	123	11.85
-2	204	19.65
-3	176	16.96
-4	499	48.07
-5	27	2.6
-
-
-This project was Inspired by openPDS. (Human Dynamics)
+This project was Inspired by [OpenPDS](https://github.com/HumanDynamics/openPDS). (Human Dynamics)
 https://github.com/HumanDynamics/openPDS
 
 **Quick summary of the 4 major opportunities to collaborate**
