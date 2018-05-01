@@ -12,7 +12,7 @@ Here an example of 2 areas of my interest I'm sharing with you.
 
 * [Top 10 - Diabetes](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=briight)  
 
-To further explore this possibility we are developing with help of RedRabbit beta users topical data lakes, all users are SMEs on their curated areas of interest. I'm very enthusiastic to show you a possible solution to the ideas we discussed... It seems durable to help augment your models with "RedRabbit new feature".
+To further explore this possibility we are developing with help of RedRabbit beta users topical data lakes, all users are SMEs on their curated areas of interest. I'm very enthusiastic to show you a possible solution to the ideas we discussed... It is durable to help augment your own models with "RedRabbit new feature".
 
 I'm enthusiastic of releasing a flexible REST-API endpoint to query the "curated" data lake programmatically. (EXPERIMENTAL). The goal was to provide a flexible integration backend tool to generate a JSON stream with defined schema.
 
@@ -27,20 +27,20 @@ Here the link to few topics endpoint:
 
 Mode details:
 The endpoint could return as well aggregated results(on specific date range, other query related filters, etc...)
-Currently the endpoint is providing the "result set" as a list. The application consuming will need to process the JSON to proper integrate it as " A FEATURE" to model, aggregate it, etc.. 
+Currently the endpoint is providing the "result set" as a list. The application consuming will need to process the JSON to proper integrate it as " A FEATURE" to model, aggregate it, Such:
 
 * * World cloud 
 * * Top 20,30 significant term(pre-defined), count frequency (histogram)
 * * kmeans, logistic or any needed ML model that will output its score as feature.
 
 AS we know to have reliable KPIs-metrics the data lake(big data) need to aggregate the best trustworth content possible by daily crawling selected relevant websites, emails, blogs, articles, tweets , databases, dropboxes, IOTs, audio and videos of the the topic of interest. The SME curation as a "Semi-supervisor ML" process is critical to allow the Date lake and its associated AI-ML models to "converge" as fast as possible.
-For testing, If you like please provide few topical areas and a possible Curator(name/email) -- acting a RedRabbit Beta user.
-Here the ML page used by the RedRabbit SME to support his process:  Cisco GPU ML Page
 
-How about this sound byte?
+For testing, If you like please provide few topical areas and a possible Curator(name/email) -- acting a RedRabbit Beta user. Here the ML page used by the RedRabbit SME to support his process:  Cisco GPU ML Page -[Link](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/paulo/HTML/ml.html)
+
+**How about this sound byte?**
 By implementing the data lake integration endpoint the RedRabbit platform will augment the HAT users experience by allowing the creation innovative new content features that could be integrate on ML models currently running at HAT servers.  The SMEs(RedRabbit users) supporting specific topic areas will improve 10x his capacity for exploring a vast amount of data with greater depth and breath.
 
-Data lake:  just above 1,000 records // Paulo-Cisco-GPU >> Project Report Link
+Data lake:  just above 4,000 records // Cisco-GPU >> Project Report Link
 Crawler: Cisco,  "Machine Learning", "deep learning", gpu, nvidia
 
 Main index SME Histogram
