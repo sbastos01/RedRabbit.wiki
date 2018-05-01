@@ -6,9 +6,9 @@ RedRabbit is PDS social-trusted big data platform allowing user content to be ag
 Check below to see how RedRabbit is helping me to dig into my areas on interest by creating a dynamically Top 10 list from 1,000s of sites crawled daily.
 
 Here an example of 2 areas of my interest I'm sharing with you.
-[Top 10 SPaceX](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=spacex)  - 
+* [Top 10 SPaceX](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=spacex)  - 
 
-[Top 10 - Diabetes](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=briight)  
+* [Top 10 - Diabetes](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=briight)  
 
 To further explore this possibility we are developing with help of RedRabbit beta users topical data lakes, all users are SMEs on their curated areas of interest. I'm very enthusiastic to show you a possible solution to the ideas we discussed... It seems durable to help augment your models with "RedRabbit new feature".
 
@@ -17,11 +17,11 @@ I'm enthusiastic of releasing a flexible REST-API endpoint to query the "curated
 The idea is that RedRabbit users/curators will eventually elect to share or not their data lake efforts for FREE or CHARGE a small amount. RedRabbit DOES not own the users data lake, or ML Models. Their curated data lake are private but shareable.
 
 Here the link to few topics endpoint:
-Company --SpaceX    http://40.71.175.166:5000/top_records?user=sergio&project=spacex&query=falcon
-Condition  -- Parkinson   http://40.71.175.166:5000/top_records?user=paulo&project=parkinson&query=tremor
-Person   -- Naval Ravikant    http://40.71.175.166:5000/top_records?user=sergio&project=luminary&query=blockchain
-Technology -- Cisco GPU    http://40.71.175.166:5000/top_records?user=paulo&project=cisco-gpu&query= nvidia 
-City -- Germany/Gottingen   http://40.71.175.166:5000/top_records?user=andre&project=gottingen&query=brain
+* Company --SpaceX    http://40.71.175.166:5000/top_records?user=sergio&project=spacex&query=falcon
+* Condition  -- Parkinson   http://40.71.175.166:5000/top_records?user=paulo&project=parkinson&query=tremor
+* Person   -- Naval Ravikant    http://40.71.175.166:5000/top_records?user=sergio&project=luminary&query=blockchain
+* Technology -- Cisco GPU    http://40.71.175.166:5000/top_records?user=paulo&project=cisco-gpu&query= nvidia 
+* City -- Germany/Gottingen   http://40.71.175.166:5000/top_records?user=andre&project=gottingen&query=brain
 
 Mode details:
 The endpoint could return as well aggregated results(on specific date range, other query related filters, etc...)
