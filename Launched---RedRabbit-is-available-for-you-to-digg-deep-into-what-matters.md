@@ -6,8 +6,9 @@ RedRabbit is PDS social-trusted big data platform allowing user content to be ag
 Check below to see how RedRabbit is helping me to dig into my areas on interest by creating a dynamically Top 10 list from 1,000s of sites crawled daily.
 
 Here an example of 2 areas of my interest I'm sharing with you.
-[Top 10 SPaceX](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=spacex)  - http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=spacex
-[Top 10 - Diabetes](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=briight)  - http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=briight
+[Top 10 SPaceX](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=spacex)  - 
+
+[Top 10 - Diabetes](http://med3d.eastus.cloudapp.azure.com:8080/RedRabbit2/sergio/HTML/top10.html?project=briight)  
 
 To further explore this possibility we are developing with help of RedRabbit beta users topical data lakes, all users are SMEs on their curated areas of interest. I'm very enthusiastic to show you a possible solution to the ideas we discussed... It seems durable to help augment your models with "RedRabbit new feature".
 
@@ -21,15 +22,15 @@ Condition  -- Parkinson   http://40.71.175.166:5000/top_records?user=paulo&proje
 Person   -- Naval Ravikant    http://40.71.175.166:5000/top_records?user=sergio&project=luminary&query=blockchain
 Technology -- Cisco GPU    http://40.71.175.166:5000/top_records?user=paulo&project=cisco-gpu&query= nvidia 
 City -- Germany/Gottingen   http://40.71.175.166:5000/top_records?user=andre&project=gottingen&query=brain
-Mode details ======================
 
-*** ALL the links above are fully functional but are experimental and will stop providing data after 100 REST APIs daily. ****** 
-
+Mode details:
 The endpoint could return as well aggregated results(on specific date range, other query related filters, etc...)
 Currently the endpoint is providing the "result set" as a list. The application consuming will need to process the JSON to proper integrate it as " A FEATURE" to model, aggregate it, etc.. 
+
 * * World cloud 
 * * Top 20,30 significant term(pre-defined), count frequency (histogram)
 * * kmeans, logistic or any needed ML model that will output its score as feature.
+
 AS we know to have reliable KPIs-metrics the data lake(big data) need to aggregate the best trustworth content possible by daily crawling selected relevant websites, emails, blogs, articles, tweets , databases, dropboxes, IOTs, audio and videos of the the topic of interest. The SME curation as a "Semi-supervisor ML" process is critical to allow the Date lake and its associated AI-ML models to "converge" as fast as possible.
 For testing, If you like please provide few topical areas and a possible Curator(name/email) -- acting a RedRabbit Beta user.
 Here the ML page used by the RedRabbit SME to support his process:  Cisco GPU ML Page
