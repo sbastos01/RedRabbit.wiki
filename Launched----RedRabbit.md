@@ -1,6 +1,8 @@
 Product  folder at: >>> https://github.com/sbastos01/RedRabbit/tree/master/RedRabbit%20ES-R
 RedRabbit Project - Open source ME2B PDS - An privacy-preserving application
 
+Launched RedRabbit is available for you to dig deep into what matters
+
 RedRabbit is PDS social-trusted big data platform allowing user content to be aggregated. It will work for the subscriber´s interests by connecting their smart phones and computers to our big data, machine learning infrastructure. It will crawl 24/7 to populate subscriber´s own cloud with relevant information, people, and events with NO ADS, fully TRANSPARENT. They will OWN their profile and history, their OWN machine learning models and ranking strategies.
 
 Check below to see how RedRabbit is helping me to dig into my areas on interest by creating a dynamically Top 10 list from 1,000s of sites crawled daily.
